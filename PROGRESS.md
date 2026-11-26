@@ -1,9 +1,10 @@
 # Progress Tracker
 
-> **Status: Day 16 of 30 complete.** Phases 1–5 are done, Phase 6 is underway,
-> weekly checkpoints 01 and 02 and mock interview #1 are recorded, and Day 17
-> continues Phase 6 with backtracking. Update this file manually after each
-> study session — honesty here is what makes the tracker useful.
+> **Status: Day 17 of 30 complete.** Phases 1–5 are done, Phase 6 is underway,
+> weekly checkpoints 01 and 02 and mock interview #1 are recorded, and Day 18
+> closes Phase 6 with pruning and constraint propagation. Update this file
+> manually after each study session — honesty here is what makes the tracker
+> useful.
 
 ## Run constants
 
@@ -12,7 +13,7 @@
 | Start date | `2026-11-01` |
 | Target completion date | `2026-12-01` _(start date + 30 practice days)_ |
 | Total roadmap days | **30** |
-| Completed days | **16 / 30** |
+| Completed days | **17 / 30** |
 | Completed phases | **5 / 10** |
 
 ## Overall counters
@@ -21,9 +22,9 @@ Update these after each session.
 
 | Metric | Count |
 |---|---|
-| Problems solved | 31 |
+| Problems solved | 33 |
 | — Easy | 13 |
-| — Medium | 16 |
+| — Medium | 18 |
 | — Hard | 2 |
 | Revision reviews done | 5 |
 | Mock interviews completed | 1 |
@@ -111,7 +112,7 @@ completion criterion in [`ROADMAP.md`](ROADMAP.md).
 | 14 | 2026-11-19 | `12-stack` | [x] | [x] | [x] | Valid Parentheses (stack + closer map, erase-pairs oracle over all 55,987 strings up to length 6); checkpoint 02: 3/3 closed-notes re-solves (Container With Most Water, Find All Anagrams, Search in Rotated Sorted Array) + `list.pop(0)` is O(n) — measured 4× growth per doubling |
 | 15 | 2026-11-21 | `13-queue-and-deque` | [x] | [x] | [x] | Implement Queue using Stacks (two-stack amortized O(1), deque differential check, transfers counted); Sliding Window Maximum (monotonic deque, O(n), brute-force differential + full-size monotone shapes); mock interview #1 — 4/4 solved, transcript and weak areas in the mock log |
 | 16 | 2026-11-26 | `14-recursion` | [x] | [x] | [x] | Climbing Stairs (naive call count measured at 109/13,529 for n = 10/20, memoized cache exactly n states, bottom-up O(1) space); recursive merge sort vs `sorted()` (randomized differential, stability on equal keys, comparisons 8,715 → 93,565 for n = 1,000 → 8,000, ~2.2× per doubling) |
-| 17 | | | [ ] | [ ] | [ ] | |
+| 17 | 2026-11-26 | `15-backtracking` | [x] | [x] | [x] | Permutations (used-flag choose→explore→un-choose, written undo trace, 720 results at n = 6, `itertools.permutations` differential); Combination Sum (sorted copy + pruning break, same-index reuse for unlimited picks, 300 random cases matched against an unbounded-coin DP count, duplicate-free by construction) |
 | 18 | | | [ ] | [ ] | [ ] | |
 | 19 | | | [ ] | [ ] | [ ] | |
 | 20 | | | [ ] | [ ] | [ ] | |

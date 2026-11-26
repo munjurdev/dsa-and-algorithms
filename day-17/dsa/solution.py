@@ -1,49 +1,102 @@
 """
-Solution for: <name>                       # e.g. Two Sum
-Day:      day-17                            # must match the folder, e.g. day-07
-Track:    dsa                               # must match the folder this file sits in
-Difficulty: Easy | Medium | Hard
+Solution for: Permutations
+Day:      day-17
+Track:    dsa
+Difficulty: Medium
 
 Full write-up (summary, approach, edge cases, tests, review date) lives in
 `problem.md` next to this file. Keep only the essentials here.
 
 Approach (one paragraph):
-    <the algorithm in words — the detail belongs in problem.md>
+    Build permutations one position at a time: mark an unused element as used,
+    append it to the current path, recurse to fill the next position, then
+    un-mark it and pop it before trying the next element. The path is a
+    complete permutation exactly when its length reaches n, and at that point a
+    *copy* is recorded so later undo steps cannot mutate the result. Every
+    element occupies each position exactly once, which produces all n! orders
+    with no duplicates because the inputs are distinct.
 
-Time Complexity:  O(...)   # justify in one clause
-Space Complexity: O(...)   # justify in one clause
-
-Review Date:  <YYYY-MM-DD — schedule 1 day, 7 days, and 30 days out>
+Time Complexity:  O(n * n!)  # n! leaves, each recorded in O(n) for the copy
+Space Complexity: O(n) extra (path + used + call stack), O(n * n!) with output
 """
 
 from __future__ import annotations
 
+import itertools
+import random
 
-def solve(nums: list[int], target: int) -> int:
-    """Replace `solve` with a descriptive name once the problem is clear.
+
+def permute(nums: list[int]) -> list[list[int]]:
+    """Return every ordering of `nums` (the input is not mutated).
 
     Args:
-        nums: <input description>
-        target: <what it means>
+        nums: distinct integers; the platform allows `1 <= len(nums) <= 6`.
 
     Returns:
-        <what the caller gets back>
-
-    Raises:
-        ValueError: <only if the problem defines invalid input behavior>
+        A list of all `n!` permutations. For an empty input this is `[[]]`,
+        the single empty permutation — the natural base case, though the
+        platform never sends it.
     """
-    # --- Solution -------------------------------------------------------
-    # Keep this section honest: only code you understand line by line.
-    raise NotImplementedError
+    results: list[list[int]] = []
+    path: list[int] = []
+    used = [False] * len(nums)
+
+    def backtrack() -> None:
+        if len(path) == len(nums):
+            results.append(path[:])  # copy: `path` keeps changing afterwards
+            return
+        for index, value in enumerate(nums):
+            if used[index]:
+                continue
+            # --- choose --------------------------------------------------
+            used[index] = True
+            path.append(value)
+
+            # --- explore -------------------------------------------------
+            backtrack()
+
+            # --- un-choose (the step that makes it backtracking) ---------
+            path.pop()
+            used[index] = False
+
+    backtrack()
+    return results
 
 
 def main() -> None:
     """Run a few checks. Every solution must pass these before you mark it done."""
-    # Typical case
-    assert solve([2, 7, 11, 15], 9) == ...  # expected: fill in
-    # Edge cases
-    assert solve([], 0) == ...               # empty input
-    assert solve([1], 1) == ...              # single element
+    # --- Small fixed cases ------------------------------------------------
+    assert permute([]) == [[]]
+    assert permute([1]) == [[1]]
+    assert permute([1, 2]) == [[1, 2], [2, 1]]
+    assert permute([1, 2, 3]) == [
+        list(order) for order in itertools.permutations([1, 2, 3])
+    ]
+
+    # --- The input is never mutated, and duplicate values stay in place ---
+    original = [4, 2, 9]
+    copy_of_original = list(original)
+    permute(original)
+    assert original == copy_of_original
+
+    # --- Randomized differential check against itertools.permutations ----
+    rng = random.Random(20261126)
+    for size in range(0, 7):
+        available = rng.sample(range(-5, 10), size)
+        expected = [list(order) for order in itertools.permutations(available)]
+        assert permute(available) == expected, available
+
+    # --- Count and content: n! results, all distinct, each a permutation ---
+    for size in range(1, 7):
+        numbers = list(range(1, size + 1))
+        results = permute(numbers)
+        assert len(results) == len(list(itertools.permutations(numbers)))
+        assert len({tuple(result) for result in results}) == len(results)
+        for result in results:
+            assert sorted(result) == numbers
+
+    assert len(permute(list(range(6)))) == 720  # n = 6, the platform maximum
+
     print("All tests passed.")
 
 
