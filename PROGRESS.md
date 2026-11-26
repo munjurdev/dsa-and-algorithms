@@ -1,9 +1,9 @@
 # Progress Tracker
 
-> **Status: Day 15 of 30 complete.** Phases 1–5 are done, weekly checkpoints 01
-> and 02 and mock interview #1 are recorded, and Day 16 opens Phase 6. Update
-> this file manually after each study session — honesty here is what makes the
-> tracker useful.
+> **Status: Day 16 of 30 complete.** Phases 1–5 are done, Phase 6 is underway,
+> weekly checkpoints 01 and 02 and mock interview #1 are recorded, and Day 17
+> continues Phase 6 with backtracking. Update this file manually after each
+> study session — honesty here is what makes the tracker useful.
 
 ## Run constants
 
@@ -12,7 +12,7 @@
 | Start date | `2026-11-01` |
 | Target completion date | `2026-12-01` _(start date + 30 practice days)_ |
 | Total roadmap days | **30** |
-| Completed days | **15 / 30** |
+| Completed days | **16 / 30** |
 | Completed phases | **5 / 10** |
 
 ## Overall counters
@@ -21,9 +21,9 @@ Update these after each session.
 
 | Metric | Count |
 |---|---|
-| Problems solved | 29 |
-| — Easy | 12 |
-| — Medium | 15 |
+| Problems solved | 31 |
+| — Easy | 13 |
+| — Medium | 16 |
 | — Hard | 2 |
 | Revision reviews done | 5 |
 | Mock interviews completed | 1 |
@@ -49,7 +49,7 @@ its core patterns without notes. Topic write-ups live in
 - [x] 11 Linked List
 - [x] 12 Stack
 - [x] 13 Queue and Deque
-- [ ] 14 Recursion
+- [x] 14 Recursion
 - [ ] 15 Backtracking
 - [ ] 16 Trees
 - [ ] 17 Binary Search Tree
@@ -81,7 +81,7 @@ List anything that still feels shaky. Re-review before moving on.
 | 3 — Hashing, Two Pointers, and Prefix Sums | 07–09 | Complete |
 | 4 — Sliding Window and Binary Search | 10–12 | Complete |
 | 5 — Linked Lists, Stacks, and Queues | 13–15 | Complete |
-| 6 — Recursion and Backtracking | 16–18 | Not started |
+| 6 — Recursion and Backtracking | 16–18 | In progress |
 | 7 — Trees, BSTs, Heaps, and Priority Queues | 19–21 | Not started |
 | 8 — Graphs and Graph Algorithms | 22–24 | Not started |
 | 9 — Greedy Algorithms and Dynamic Programming | 25–27 | Not started |
@@ -110,7 +110,7 @@ completion criterion in [`ROADMAP.md`](ROADMAP.md).
 | 13 | 2026-11-18 | `11-linked-list` | [x] | [x] | [x] | Reverse Linked List (iterative + recursive, in-place node identity asserted); Linked List Cycle (Floyd, identity not value comparison, visited-set differential check) |
 | 14 | 2026-11-19 | `12-stack` | [x] | [x] | [x] | Valid Parentheses (stack + closer map, erase-pairs oracle over all 55,987 strings up to length 6); checkpoint 02: 3/3 closed-notes re-solves (Container With Most Water, Find All Anagrams, Search in Rotated Sorted Array) + `list.pop(0)` is O(n) — measured 4× growth per doubling |
 | 15 | 2026-11-21 | `13-queue-and-deque` | [x] | [x] | [x] | Implement Queue using Stacks (two-stack amortized O(1), deque differential check, transfers counted); Sliding Window Maximum (monotonic deque, O(n), brute-force differential + full-size monotone shapes); mock interview #1 — 4/4 solved, transcript and weak areas in the mock log |
-| 16 | | | [ ] | [ ] | [ ] | |
+| 16 | 2026-11-26 | `14-recursion` | [x] | [x] | [x] | Climbing Stairs (naive call count measured at 109/13,529 for n = 10/20, memoized cache exactly n states, bottom-up O(1) space); recursive merge sort vs `sorted()` (randomized differential, stability on equal keys, comparisons 8,715 → 93,565 for n = 1,000 → 8,000, ~2.2× per doubling) |
 | 17 | | | [ ] | [ ] | [ ] | |
 | 18 | | | [ ] | [ ] | [ ] | |
 | 19 | | | [ ] | [ ] | [ ] | |
