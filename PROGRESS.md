@@ -1,10 +1,9 @@
 # Progress Tracker
 
-> **Status: Day 17 of 30 complete.** Phases 1–5 are done, Phase 6 is underway,
-> weekly checkpoints 01 and 02 and mock interview #1 are recorded, and Day 18
-> closes Phase 6 with pruning and constraint propagation. Update this file
-> manually after each study session — honesty here is what makes the tracker
-> useful.
+> **Status: Day 18 of 30 complete.** Phases 1–6 are done, weekly checkpoints
+> 01 and 02 and mock interview #1 are recorded, and Day 19 opens Phase 7 with
+> trees, BSTs, and heaps. Update this file manually after each study session —
+> honesty here is what makes the tracker useful.
 
 ## Run constants
 
@@ -13,8 +12,8 @@
 | Start date | `2026-11-01` |
 | Target completion date | `2026-12-01` _(start date + 30 practice days)_ |
 | Total roadmap days | **30** |
-| Completed days | **17 / 30** |
-| Completed phases | **5 / 10** |
+| Completed days | **18 / 30** |
+| Completed phases | **6 / 10** |
 
 ## Overall counters
 
@@ -22,10 +21,10 @@ Update these after each session.
 
 | Metric | Count |
 |---|---|
-| Problems solved | 33 |
+| Problems solved | 35 |
 | — Easy | 13 |
-| — Medium | 18 |
-| — Hard | 2 |
+| — Medium | 19 |
+| — Hard | 3 |
 | Revision reviews done | 5 |
 | Mock interviews completed | 1 |
 | Timed practice sessions | 2 |
@@ -51,7 +50,7 @@ its core patterns without notes. Topic write-ups live in
 - [x] 12 Stack
 - [x] 13 Queue and Deque
 - [x] 14 Recursion
-- [ ] 15 Backtracking
+- [x] 15 Backtracking
 - [ ] 16 Trees
 - [ ] 17 Binary Search Tree
 - [ ] 18 Heaps and Priority Queue
@@ -82,7 +81,7 @@ List anything that still feels shaky. Re-review before moving on.
 | 3 — Hashing, Two Pointers, and Prefix Sums | 07–09 | Complete |
 | 4 — Sliding Window and Binary Search | 10–12 | Complete |
 | 5 — Linked Lists, Stacks, and Queues | 13–15 | Complete |
-| 6 — Recursion and Backtracking | 16–18 | In progress |
+| 6 — Recursion and Backtracking | 16–18 | Complete |
 | 7 — Trees, BSTs, Heaps, and Priority Queues | 19–21 | Not started |
 | 8 — Graphs and Graph Algorithms | 22–24 | Not started |
 | 9 — Greedy Algorithms and Dynamic Programming | 25–27 | Not started |
@@ -113,7 +112,7 @@ completion criterion in [`ROADMAP.md`](ROADMAP.md).
 | 15 | 2026-11-21 | `13-queue-and-deque` | [x] | [x] | [x] | Implement Queue using Stacks (two-stack amortized O(1), deque differential check, transfers counted); Sliding Window Maximum (monotonic deque, O(n), brute-force differential + full-size monotone shapes); mock interview #1 — 4/4 solved, transcript and weak areas in the mock log |
 | 16 | 2026-11-26 | `14-recursion` | [x] | [x] | [x] | Climbing Stairs (naive call count measured at 109/13,529 for n = 10/20, memoized cache exactly n states, bottom-up O(1) space); recursive merge sort vs `sorted()` (randomized differential, stability on equal keys, comparisons 8,715 → 93,565 for n = 1,000 → 8,000, ~2.2× per doubling) |
 | 17 | 2026-11-26 | `15-backtracking` | [x] | [x] | [x] | Permutations (used-flag choose→explore→un-choose, written undo trace, 720 results at n = 6, `itertools.permutations` differential); Combination Sum (sorted copy + pruning break, same-index reuse for unlimited picks, 300 random cases matched against an unbounded-coin DP count, duplicate-free by construction) |
-| 18 | | | [ ] | [ ] | [ ] | |
+| 18 | 2026-11-27 | `15-backtracking` | [x] | [x] | [x] | Subsets (record-on-entry + increasing-index bound, bit-mask oracle over 200 randomized cases, 1,024 at n = 10); N-Queens (row-by-row, `col`/`row-col`/`row+col` sets, counts 1/0/0/2/10/4/40/92/352 verified, every board re-checked without the sets) |
 | 19 | | | [ ] | [ ] | [ ] | |
 | 20 | | | [ ] | [ ] | [ ] | |
 | 21 | | | [ ] | [ ] | [ ] | |
