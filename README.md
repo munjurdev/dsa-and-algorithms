@@ -4,10 +4,10 @@ A personal, structured **30-day** repository for learning Data Structures and
 Algorithms from fundamentals to advanced interview topics, using **Python** as
 the primary language.
 
-> **Current status: Day 18 of 30 complete.** Phases 1–6 are finished, and
-> weekly checkpoints 01–02 and mock interview #1 are logged in
-> [`PROGRESS.md`](PROGRESS.md). The counters below are updated after each
-> session — never in advance.
+> **Current status: Day 19 of 30 complete.** Phases 1–6 are finished, Phase 7
+> (trees, BSTs, heaps) is underway, and weekly checkpoints 01–02 and mock
+> interview #1 are logged in [`PROGRESS.md`](PROGRESS.md). The counters below
+> are updated after each session — never in advance.
 
 ## Learning objectives
 
@@ -104,9 +104,9 @@ day for consolidation.
 | Metric | Value |
 |---|---|
 | Roadmap days | 30 |
-| Completed days | 18 |
+| Completed days | 19 |
 | Phases completed | 6 / 10 |
-| Problems solved | 35 (Easy 13 · Medium 19 · Hard 3) |
+| Problems solved | 37 (Easy 14 · Medium 20 · Hard 3) |
 
 _Update these counters in [`PROGRESS.md`](PROGRESS.md) after each session._
 
