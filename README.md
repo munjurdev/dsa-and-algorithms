@@ -1,4 +1,4 @@
-# DSA and Algorithms
+# DSA and Algorithms!
 
 A personal, structured **30-day** repository for learning Data Structures and
 Algorithms from fundamentals to advanced interview topics, using **Python** as

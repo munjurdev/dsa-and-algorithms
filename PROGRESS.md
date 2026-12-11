@@ -1,4 +1,4 @@
-# Progress Tracker
+# Progress Tracker!
 
 > **Status: Day 19 of 30 complete.** Phases 1–6 are done, Phase 7 is underway,
 > weekly checkpoints 01 and 02 and mock interview #1 are recorded, and Day 20
